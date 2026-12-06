@@ -1,5 +1,5 @@
 Trying "ns2.openprovider.be"
-;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 46898
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 53602
 ;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0
 
 ;; QUESTION SECTION:
@@ -8,31 +8,31 @@ Trying "ns2.openprovider.be"
 ;; ANSWER SECTION:
 ns2.openprovider.be.	900	IN	A	162.159.27.96
 
-Received 53 bytes from 127.0.0.53#53 in 95 ms
+Received 53 bytes from 127.0.0.53#53 in 125 ms
 Trying "ns2.openprovider.be"
-;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 13810
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 59878
 ;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0
 
 ;; QUESTION SECTION:
 ;ns2.openprovider.be.		IN	AAAA
 
 ;; ANSWER SECTION:
-ns2.openprovider.be.	900	IN	AAAA	2400:cb00:2049:1::a29f:1b60
+ns2.openprovider.be.	899	IN	AAAA	2400:cb00:2049:1::a29f:1b60
 
-Received 65 bytes from 127.0.0.53#53 in 101 ms
+Received 65 bytes from 127.0.0.53#53 in 123 ms
 Trying "ns2.openprovider.be"
-;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 58258
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 29394
 ;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 0
 
 ;; QUESTION SECTION:
 ;ns2.openprovider.be.		IN	MX
 
 ;; AUTHORITY SECTION:
-openprovider.be.	299	IN	SOA	ns-eu-west-2.openprovider.eu. sre.openprovider.nl. 2026102502 3600 600 604800 600
+openprovider.be.	300	IN	SOA	ns-eu-west-2.openprovider.eu. sre.openprovider.nl. 2026102502 3600 600 604800 600
 
-Received 120 bytes from 127.0.0.53#53 in 108 ms
+Received 120 bytes from 127.0.0.53#53 in 236 ms
 Trying "ns2.openprovider.be"
-;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 6361
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 6157
 ;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 0
 
 ;; QUESTION SECTION:
@@ -41,4 +41,4 @@ Trying "ns2.openprovider.be"
 ;; AUTHORITY SECTION:
 openprovider.be.	300	IN	SOA	ns-eu-west-2.openprovider.eu. sre.openprovider.nl. 2026102502 3600 600 604800 600
 
-Received 120 bytes from 127.0.0.53#53 in 221 ms
+Received 120 bytes from 127.0.0.53#53 in 294 ms
