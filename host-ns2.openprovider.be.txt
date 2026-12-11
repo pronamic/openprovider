@@ -1,44 +1,44 @@
 Trying "ns2.openprovider.be"
-;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 50143
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 64473
 ;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0
 
 ;; QUESTION SECTION:
 ;ns2.openprovider.be.		IN	A
 
 ;; ANSWER SECTION:
-ns2.openprovider.be.	300	IN	A	162.159.27.96
+ns2.openprovider.be.	900	IN	A	162.159.27.96
 
-Received 53 bytes from 127.0.0.53#53 in 0 ms
+Received 72 bytes from 127.0.0.100#53 in 149 ms
 Trying "ns2.openprovider.be"
-;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 38200
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 38468
 ;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0
 
 ;; QUESTION SECTION:
 ;ns2.openprovider.be.		IN	AAAA
 
 ;; ANSWER SECTION:
-ns2.openprovider.be.	300	IN	AAAA	2400:cb00:2049:1::a29f:1b60
+ns2.openprovider.be.	900	IN	AAAA	2400:cb00:2049:1::a29f:1b60
 
-Received 65 bytes from 127.0.0.53#53 in 6 ms
+Received 84 bytes from 127.0.0.100#53 in 192 ms
 Trying "ns2.openprovider.be"
-;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 7637
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 56248
 ;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 0
 
 ;; QUESTION SECTION:
 ;ns2.openprovider.be.		IN	MX
 
 ;; AUTHORITY SECTION:
-openprovider.be.	600	IN	SOA	ns-eu-west-2.openprovider.eu. sre.openprovider.nl. 2026102502 3600 600 604800 600
+openprovider.be.	300	IN	SOA	ns-eu-west-2.openprovider.eu. sre.openprovider.nl. 2026102502 3600 600 604800 600
 
-Received 120 bytes from 127.0.0.53#53 in 90 ms
+Received 135 bytes from 127.0.0.100#53 in 412 ms
 Trying "ns2.openprovider.be"
-;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 42358
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 55515
 ;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 0
 
 ;; QUESTION SECTION:
 ;ns2.openprovider.be.		IN	HTTPS
 
 ;; AUTHORITY SECTION:
-openprovider.be.	600	IN	SOA	ns-eu-west-2.openprovider.eu. sre.openprovider.nl. 2026102502 3600 600 604800 600
+openprovider.be.	300	IN	SOA	ns-eu-west-2.openprovider.eu. sre.openprovider.nl. 2026102502 3600 600 604800 600
 
-Received 120 bytes from 127.0.0.53#53 in 85 ms
+Received 135 bytes from 127.0.0.100#53 in 145 ms
