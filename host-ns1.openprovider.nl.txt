@@ -1,16 +1,16 @@
 Trying "ns1.openprovider.nl"
-;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 63341
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 42638
 ;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0
 
 ;; QUESTION SECTION:
 ;ns1.openprovider.nl.		IN	A
 
 ;; ANSWER SECTION:
-ns1.openprovider.nl.	807	IN	A	162.159.26.10
+ns1.openprovider.nl.	189	IN	A	162.159.26.10
 
-Received 53 bytes from 127.0.0.53#53 in 4 ms
+Received 72 bytes from 127.0.0.100#53 in 3 ms
 Trying "ns1.openprovider.nl"
-;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 54958
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 24447
 ;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0
 
 ;; QUESTION SECTION:
@@ -19,9 +19,9 @@ Trying "ns1.openprovider.nl"
 ;; ANSWER SECTION:
 ns1.openprovider.nl.	900	IN	AAAA	2400:cb00:2049:1::a29f:1a0a
 
-Received 65 bytes from 127.0.0.53#53 in 6 ms
+Received 84 bytes from 127.0.0.100#53 in 8 ms
 Trying "ns1.openprovider.nl"
-;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 48568
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 32097
 ;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 0
 
 ;; QUESTION SECTION:
@@ -30,9 +30,9 @@ Trying "ns1.openprovider.nl"
 ;; AUTHORITY SECTION:
 openprovider.nl.	300	IN	SOA	ns-2004.awsdns-58.co.uk. dns.openprovider.eu. 2026120301 10800 3600 604800 3600
 
-Received 115 bytes from 127.0.0.53#53 in 95 ms
+Received 130 bytes from 127.0.0.100#53 in 149 ms
 Trying "ns1.openprovider.nl"
-;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 55940
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 41938
 ;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 0
 
 ;; QUESTION SECTION:
@@ -41,4 +41,4 @@ Trying "ns1.openprovider.nl"
 ;; AUTHORITY SECTION:
 openprovider.nl.	300	IN	SOA	ns-2004.awsdns-58.co.uk. dns.openprovider.eu. 2026120301 10800 3600 604800 3600
 
-Received 115 bytes from 127.0.0.53#53 in 90 ms
+Received 130 bytes from 127.0.0.100#53 in 158 ms
