@@ -52,5 +52,3 @@ https://support.openprovider.eu/hc/en-us/articles/360001674667-Contact-Openprovi
 
 - https://www.pronamic.nl/
 - https://www.openprovider.com/
-
-[![Pronamic - Work with us](https://github.com/pronamic/brand-resources/blob/main/banners/pronamic-work-with-us-leaderboard-728x90%404x.png)](https://www.pronamic.eu/contact/)
